@@ -1,0 +1,9 @@
+[project]
+name = "extract"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dlt[bigquery,duckdb]>=1.27.2",
+]
