@@ -219,3 +219,6 @@ __marimo__/
 
 # Database
 *.duckdb
+
+# Ignore learning docs
+learning_plan.md
