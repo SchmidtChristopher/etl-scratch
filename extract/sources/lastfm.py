@@ -11,7 +11,7 @@ logger = logging.getLogger(__name__)
 
 BASE_URL = "http://ws.audioscrobbler.com/2.0/"
 USERNAME = "schmidt2k"
-API_KEY = os.environ["LASTFM_API_KEY"]
+API_KEY = os.environ["LASTFM_API_KEY"] # not using .get(). Fail early
 
 _retry = Retry(
     total=5,
